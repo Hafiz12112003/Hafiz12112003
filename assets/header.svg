@@ -3,12 +3,21 @@
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060d1f"/><stop offset="0.55" stop-color="#0f2a63"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
 <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7aa2ff" stop-opacity="0.35"/><stop offset="1" stop-color="#7aa2ff" stop-opacity="0"/></radialGradient>
 <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7aa2ff" fill-opacity="0.18"/></pattern>
+<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0">
+<stop offset="0" stop-color="#bcd2ff"/><stop offset="0.4" stop-color="#bcd2ff"/><stop offset="0.5" stop-color="#ffffff"/><stop offset="0.6" stop-color="#bcd2ff"/><stop offset="1" stop-color="#bcd2ff"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1000 0;1000 0" dur="5s" repeatCount="indefinite"/>
+</linearGradient>
 </defs>
 <rect width="1000" height="240" rx="18" fill="url(#bg)"/>
 <rect width="1000" height="240" rx="18" fill="url(#dots)"/>
 <circle cx="820" cy="60" r="150" fill="url(#glow)"><animate attributeName="cx" values="780;860;780" dur="9s" repeatCount="indefinite"/></circle>
 <circle cx="160" cy="210" r="130" fill="url(#glow)"><animate attributeName="cx" values="160;240;160" dur="11s" repeatCount="indefinite"/></circle>
-<text x="500" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="1">Muhammad Hafiz</text>
+<circle cx="120" cy="50" r="2" fill="#ffffff"><animate attributeName="opacity" values="0.1;1;0.1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="300" cy="190" r="1.5" fill="#ffffff"><animate attributeName="opacity" values="1;0.1;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="700" cy="40" r="1.5" fill="#ffffff"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.5s" repeatCount="indefinite"/></circle>
+<circle cx="880" cy="180" r="2" fill="#ffffff"><animate attributeName="opacity" values="1;0.1;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="560" cy="210" r="1.5" fill="#ffffff"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.5s" repeatCount="indefinite"/></circle>
+<text x="500" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="url(#shine)" letter-spacing="1">Muhammad Hafiz</text>
 <text x="500" y="156" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#a9c1ff" letter-spacing="6">FULL STACK &amp; AI ENGINEER</text>
-<rect x="430" y="182" width="140" height="3" rx="1.5" fill="#7aa2ff"/>
+<rect x="430" y="182" width="140" height="3" rx="1.5" fill="#7aa2ff"><animate attributeName="width" values="40;140;40" dur="4s" repeatCount="indefinite"/><animate attributeName="x" values="480;430;480" dur="4s" repeatCount="indefinite"/></rect>
 </svg>

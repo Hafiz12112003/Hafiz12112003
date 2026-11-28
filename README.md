@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="Muhammad Hafiz" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7AA2FF&center=true&vCenter=true&width=700&lines=I+build+full+stack+apps+with+React+%2B+Flask;I+ship+AI+features%3A+RL%2C+RAG%2C+tool+calling%2C+graph+ML;Everything+below+is+live+and+deployed" alt="typing"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7AA2FF&center=true&vCenter=true&width=700&lines=I+build+full+stack+apps+with+React+%2B+Flask;I+ship+AI+features%3A+RL%2C+RAG%2C+voice+agents%2C+graph+ML;Everything+below+is+live+and+deployed" alt="typing"/></a>
 
 <br/>
 
@@ -12,21 +12,23 @@
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## About
 
-B.Tech Information Technology graduate (2025), based in Tamil Nadu, India. I build full stack products end to end, from the database and API to the interface and deployment, and I like adding an AI layer that does real work: reinforcement learning, retrieval, tool calling, graph models.
+B.Tech Information Technology graduate (2025), based in Tamil Nadu, India. I build full stack products end to end, from the database and API to the interface and deployment, and I like adding an AI layer that does real work: reinforcement learning, retrieval, voice agents, graph models.
 
 Open to **fresher / entry-level roles**: Full Stack Developer, Junior Web Developer, AI/ML Engineer.
 
-<br/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Featured Projects
 
 <table>
 <tr>
 <td colspan="2" valign="top">
+
+<img src="assets/bar.svg" alt="" width="100%"/>
 
 ### Connect Four AI Arena (flagship)
 **A reinforcement-learning agent you can play against, and look inside.**
@@ -41,6 +43,8 @@ A PyTorch DQN (84-128-128-7 network, no libraries doing the RL for me) trained t
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/bar.svg" alt="" width="100%"/>
+
 ### Scout
 **Football scouting on a graph database.**
 Players, clubs, managers and agents modelled as a Neo4j graph (about 775 players across the Premier League, La Liga, Bundesliga, Ligue 1 and Serie A). Includes a player value model with similar-player search, a Hidden Gems page, a club-to-player Reach finder, and a natural-language scouting assistant powered by Groq.
@@ -51,6 +55,8 @@ Players, clubs, managers and agents modelled as a Neo4j graph (about 775 players
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/bar.svg" alt="" width="100%"/>
 
 ### ShopNest
 **E-commerce with an AI shopping assistant.**
@@ -65,6 +71,8 @@ RAG pipeline over store FAQs, streaming chat, order tracking through tool callin
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/bar.svg" alt="" width="100%"/>
+
 ### VoiceLens
 **Call-quality inspector for AI voice agents.**
 Rule-based analysis of voice-agent conversations: a call inspector, conversation-lane timeline, rule registry, and a stateless analyze endpoint with a "Try it" workbench. Backend has 250+ tests. Demo runs on hand-written synthetic calls.
@@ -75,6 +83,8 @@ Rule-based analysis of voice-agent conversations: a call inspector, conversation
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/bar.svg" alt="" width="100%"/>
 
 ### Signal Stitcher
 **Turns scattered feedback into themes.**
@@ -88,27 +98,95 @@ Pipeline that ingests GitHub issues and Google Play reviews into one schema, clu
 </tr>
 </table>
 
-<br/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## More Work
 
-| Project | What it is | Link |
-|---|---|---|
-| AIVOA Complaint Management | Pharma complaint intake: PDF/email ingestion, extraction, LangGraph workflow, duplicate detection | [Code](https://github.com/Hafiz12112003/aivoa-complaint-management-system) |
-| Mini SaaS Template Store | Full stack template marketplace, React + Node/Express | [Code](https://github.com/Hafiz12112003/fullstack-intern-task) |
-| EyeSight | Diabetic retinopathy detection with EfficientNet, ResNet, DenseNet (90%+ accuracy) | [Code](https://github.com/Hafiz12112003/Eyesight-dr-detection) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br/>
+<img src="assets/bar.svg" alt="" width="100%"/>
+
+### Account Signal Engine
+**Finds at-risk customer accounts and shows its evidence.**
+Multi-tenant engine that turns usage, call and CRM signals into findings. SQL detectors plus an LLM correlator return a verdict with cited evidence, a provenance check rejects fabricated or cross-tenant citations, and a human approval queue gates every action. 17 guardrail tests. Built on synthetic data.
+
+`FastAPI` `Postgres` `pgvector` `Redis` `Groq`
+
+[Live demo](https://account-signal-engine.netlify.app) | [Code](https://github.com/Hafiz12112003/account-signal-engine)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/bar.svg" alt="" width="100%"/>
+
+### NexovAI Voice Agent
+**A voice agent that books doctor appointments.**
+Phone-style call in the browser: the agent checks availability, books and cancels appointments, and reads the caller's spoken phone number back before changing anything. Dashboard shows the live transcript, doctors, slots and appointments.
+
+`Pipecat` `ElevenLabs` `Gemini` `Python` `React` `Vite`
+
+[Code](https://github.com/Hafiz12112003/nexovai-voice-agent)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/bar.svg" alt="" width="100%"/>
+
+### AIVOA Complaint Management
+**Pharma complaint intake.**
+PDF and email ingestion, extraction, a LangGraph workflow and duplicate detection.
+
+`Python` `LangGraph`
+
+[Code](https://github.com/Hafiz12112003/aivoa-complaint-management-system)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/bar.svg" alt="" width="100%"/>
+
+### Mini SaaS Template Store
+**Template marketplace.**
+Full stack store for browsing and buying templates.
+
+`React` `Node` `Express`
+
+[Code](https://github.com/Hafiz12112003/fullstack-intern-task)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<img src="assets/bar.svg" alt="" width="100%"/>
+
+### EyeSight
+**Diabetic retinopathy detection.**
+Image classification with EfficientNet, ResNet and DenseNet, reaching 90%+ accuracy, served through a React + Flask app.
+
+`TensorFlow` `Flask` `React`
+
+[Code](https://github.com/Hafiz12112003/Eyesight-dr-detection)
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,vite,js,ts,html,css,tailwind,python,pytorch,flask,nodejs,express,mongodb,mysql,neo4j,aws,docker,git,github,vscode&theme=dark" alt="skills"/>
+<img src="https://skillicons.dev/icons?i=react,vite,js,ts,html,css,tailwind,python,pytorch,flask,fastapi,nodejs,express,mongodb,mysql,postgres,redis,neo4j,aws,docker,git,github,vscode&theme=dark" alt="skills"/>
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## GitHub Stats
 
@@ -119,7 +197,7 @@ Pipeline that ingests GitHub issues and Google Play reviews into one schema, clu
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Certifications
 
