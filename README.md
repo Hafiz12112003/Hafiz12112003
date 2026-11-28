@@ -1,7 +1,6 @@
-@'
-<div align="center">
+﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060d1f,50:0f2a63,100:2563eb&height=230&section=header&text=Muhammad%20Hafiz&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Engineer&descSize=20&descAlignY=60&animation=fadeIn" alt="header" width="100%"/>
+<img src="assets/header.svg" alt="Muhammad Hafiz" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7AA2FF&center=true&vCenter=true&width=700&lines=I+build+full+stack+apps+with+React+%2B+Flask;I+ship+AI+features%3A+RL%2C+RAG%2C+tool+calling%2C+graph+ML;Everything+below+is+live+and+deployed" alt="typing"/></a>
 
@@ -132,7 +131,6 @@ AWS Cloud Practitioner | Complete Python Bootcamp (Udemy) | Java Full Stack Trai
 
 **Let's build something. [hafiz12112003@gmail.com](mailto:hafiz12112003@gmail.com)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:0f2a63,100:060d1f&height=120&section=footer" alt="footer" width="100%"/>
+<img src="assets/footer.svg" alt="footer" width="100%"/>
 
 </div>
-'@ | Set-Content -Path .\README.md -Encoding utf8

@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060d1f"/><stop offset="0.55" stop-color="#0f2a63"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7aa2ff" stop-opacity="0.35"/><stop offset="1" stop-color="#7aa2ff" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7aa2ff" fill-opacity="0.18"/></pattern>
+</defs>
+<rect width="1000" height="240" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="240" rx="18" fill="url(#dots)"/>
+<circle cx="820" cy="60" r="150" fill="url(#glow)"><animate attributeName="cx" values="780;860;780" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="160" cy="210" r="130" fill="url(#glow)"><animate attributeName="cx" values="160;240;160" dur="11s" repeatCount="indefinite"/></circle>
+<text x="500" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="1">Muhammad Hafiz</text>
+<text x="500" y="156" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#a9c1ff" letter-spacing="6">FULL STACK &amp; AI ENGINEER</text>
+<rect x="430" y="182" width="140" height="3" rx="1.5" fill="#7aa2ff"/>
+</svg>
